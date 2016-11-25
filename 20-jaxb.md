@@ -6,6 +6,8 @@ Pour les exercices de ce chapitre, nous utiliserons ```JUNIT``` le framework de 
 
 Chaque exercice de ce TD implique que tous les tests passe au vert (aidez vous de votre IDE) 
 
+> *Les classes a modifier se trouve dans le package ```fr.univ.tours.siad.jaxb.model``` du dossier ```src/main/java``` du module 20-jaxb-td1.*
+
 ---
 ## TD 1
 
