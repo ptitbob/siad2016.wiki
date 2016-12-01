@@ -1,15 +1,60 @@
 ##Java API for WebService - aka SOAP
 
-> Old fashioned WebService :D
+> Old fashioned WebService :smirk:
 
-Dans ce module, le but sera d'exposer des webservice SOAP au nombre de 3.
+Dans ce module, le but sera d'exposer un webservice SOAP.
 
 Vous vous appuyerez sur les entité définie dans le module ```91-data```
 
 Afin de produire le résultat attendu, vous devrez créer des services (EJB) qui vous permettrons de recupérer les données depuis la base.
+
+Puis au niveau de chaque ws, au cas selon vos choix d'implementation, renvoyer les données directement ou les transformer sous forme d'objet de transfert.
 
 ---
 
 ### Le modele
 
 ![Le modele](images/modele.png)
+
+Le liaison ```OneToMany``` sont implémenté sous forme Lazy.
+
+> ***Petit rappel*** : une liaison (```@OneToMany```, ```@OneToOne```, ```@ManyToOne```) implique que les donnée seront chargé via une requete différente lorsque celle-ci seront accédées.
+> Parfois, cela implique un nombre considérable de requête, parfois non... :smiley: 
+
+---
+
+## Les webservices
+
+### Webservice de politesse :smirk:
+
+Implementer un webservice qui vous dit bonjour en réponse au passage d'un nom, et un autre qui renvoi la chaine "*Bienvenue à Blois*"
+
+Le nom du webservice sera : ```siadHelloService```
+
+Le nom du "port" sera : ```siadHello```
+
+### Webservice region
+
+Vous devrez implementer un webservice exposant 3 méthodes : 
+
+* La liste des régions
+    * Informations renvoyées : 
+        * Nom de la région
+        * n° INSEE de la région
+    * Nom de la méthode (en terme wsdl) : ```region_liste````
+* Information de la région
+    * Informations renvoyées
+        * Nom de la région
+        * n° INSEE de la région
+        * Nom du chef lieu (listes des code postaux)
+        * Liste des département
+    * nom de la méthode
+* Liste de toutes les villes de la région
+    * Informations renvoyées
+        * Nom de la ville
+            * liste des code postaux attachés
+
+Le nom du webservice sera : ```siadRegionService```
+
+Le nom du "port" sera : ```siadRegion```
+
