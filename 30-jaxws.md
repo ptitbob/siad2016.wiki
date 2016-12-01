@@ -4,7 +4,7 @@
 
 Dans ce module, le but sera d'exposer un webservice SOAP.
 
-Vous vous appuyerez sur les entité définie dans le module ```91-data```
+Vous vous appuyerez sur les entités définies dans le module ```91-data```
 
 Afin de produire le résultat attendu, vous devrez créer des services (EJB) qui vous permettrons de recupérer les données depuis la base.
 
