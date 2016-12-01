@@ -8,6 +8,8 @@ Vous vous appuyerez sur les entité définie dans le module ```91-data```
 
 Afin de produire le résultat attendu, vous devrez créer des services (EJB) qui vous permettrons de recupérer les données depuis la base.
 
-###Le modele
+---
 
-![Le modele](/images/modele.png)
+### Le modele
+
+![Le modele](images/modele.png)
