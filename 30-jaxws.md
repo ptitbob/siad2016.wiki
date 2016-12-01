@@ -43,6 +43,8 @@ Vous devrez implementer un webservice exposant 3 méthodes :
         * n° INSEE de la région
     * Nom de la méthode (en terme wsdl) : ```region_liste````
 * Information de la région
+    * Information neccessaire
+        * n° INSEE de la région
     * Informations renvoyées
         * Nom de la région
         * n° INSEE de la région
@@ -50,6 +52,10 @@ Vous devrez implementer un webservice exposant 3 méthodes :
         * Liste des département
     * nom de la méthode
 * Liste de toutes les villes de la région
+    * Information neccessaire
+        * nombre d'item max
+        * index de départ (permet avec le precedent de limité et donc d'assurer une pagination)
+        * N° INSEE de la région
     * Informations renvoyées
         * Nom de la ville
             * liste des code postaux attachés
