@@ -50,7 +50,7 @@ Vous devrez implementer un webservice exposant 3 méthodes :
         * n° INSEE de la région
         * Nom du chef lieu (listes des code postaux)
         * Liste des département
-    * nom de la méthode
+    * nom de la méthode : ```region_information```
 * Liste de toutes les villes de la région
     * Information neccessaire
         * nombre d'item max
@@ -59,6 +59,7 @@ Vous devrez implementer un webservice exposant 3 méthodes :
     * Informations renvoyées
         * Nom de la ville
             * liste des code postaux attachés
+    * nom de la méthode : ```region_liste_villes```
 
 Le nom du webservice sera : ```siadRegionService```
 
