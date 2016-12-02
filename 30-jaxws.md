@@ -10,6 +10,8 @@ Afin de produire le résultat attendu, vous devrez créer des services (EJB) qui
 
 Puis au niveau de chaque ws, au cas selon vos choix d'implementation, renvoyer les données directement ou les transformer sous forme d'objet de transfert.
 
+> ***Pour cet exercice, vous devrez utiliser*** (*exceptionnellement*) ***Netbeans et glassfish***
+
 ---
 
 ### Le modele
@@ -41,7 +43,7 @@ Vous devrez implementer un webservice exposant 3 méthodes :
     * Informations renvoyées : 
         * Nom de la région
         * n° INSEE de la région
-    * Nom de la méthode (en terme wsdl) : ```region_liste````
+    * Nom de la méthode (en terme wsdl) : ```region_liste```
 * Information de la région
     * Information neccessaire
         * n° INSEE de la région
