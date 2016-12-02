@@ -73,9 +73,9 @@ Vous devrez implementer un webservice exposant 3 méthodes :
             * liste des code postaux attachés
     * nom de la méthode : ```region_liste_villes```
 
-Le nom du webservice sera : ```siadRegionService```
+Le nom du webservice sera : ```SiadRegionService```
 
-Le nom du "port" sera : ```siadRegion```
+Le nom du "port" sera : ```SiadRegion```
 
 ---
 
