@@ -10,8 +10,17 @@ Afin de produire le résultat attendu, vous devrez créer des services (EJB) qui
 
 Puis au niveau de chaque ws, au cas selon vos choix d'implementation, renvoyer les données directement ou les transformer sous forme d'objet de transfert.
 
-> ***Pour cet exercice, vous devrez utiliser*** (*exceptionnellement*) ***Netbeans et glassfish***
+> ***Pour cet exercice, vous devrez utiliser*** (*exceptionnellement*) ***Netbeans et glassfish*** ainsi que SOAPUI (*que vous devrez installer* - cf ci-dessous).
 
+---
+
+#### Installation de SOAPUI
+
+Rendez vous sur [Page de download SOAPUI](https://www.soapui.org/downloads/soapui.html)
+
+Une fois téléchargé, lancer l'installeur et suivez l'installation par défaut (sans inclure source ou autre, limitez vous à l’essentiel)
+
+Une fois installé, passez à la suite.
 ---
 
 ### Le modele
@@ -67,3 +76,10 @@ Le nom du webservice sera : ```siadRegionService```
 
 Le nom du "port" sera : ```siadRegion```
 
+---
+
+#### Que faire du wsdl avec SOAPUI ?  :smiling_imp:
+
+* Lancez SOAPUI, clic droit sur projet : sélectionnez "***new SOAP Project***
+* Dans le dialogue ouvert, choisissez un nom et fournissez le wsdl téléchargé.
+* ...
