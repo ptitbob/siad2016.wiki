@@ -41,7 +41,7 @@ Le liaison ```OneToMany``` sont implémenté sous forme Lazy.
 
 Implementer un webservice qui vous dit bonjour en réponse au passage d'un nom, et un autre qui renvoi la chaine "*Bienvenue à Blois*"
 
-Le nom du webservice sera : ```siadHelloService```
+Le nom du webservice sera : ```SiadHelloService```
 
 Le nom du "port" sera : ```siadHello```
 
