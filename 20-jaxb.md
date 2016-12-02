@@ -41,8 +41,8 @@ Validation des annotations portée sur la classe Donor (et pas seulement ;) )
     * ```donorType``` : *type*
     * ```id``` : *identifiant*
         * *Doit être placé en tant qu'attribut*
-    * ```name``` : *Nom*
-    * ```surname``` : *Prenom*
+    * ```name``` : *Prenom*
+    * ```surname``` : *Nom*
     * ```phoneNumberList``` : *telephones*
     * ```address``` : *addresse_principale*
 
