@@ -43,7 +43,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 ## Barême
 
 * Respet des recommandations (organisation du code) : 2 points
-* Respet des bonnes pratique Java et respet des consigne y afférent : 2 points
+* Respet des bonnes pratique Java et respet des consignes y afférent : 2 points
 * Projet compilant (et au moins un peu modifié) : 1 points
 * Annotation des beans renvoyé pour le binding XML : 3 points
 * SOAP (5 points)
