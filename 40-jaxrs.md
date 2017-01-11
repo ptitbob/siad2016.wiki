@@ -72,5 +72,6 @@ Créer une ressource afin de manipuler les villes.
     * Suppression d'une ville
 * PUT
     * Modifier le nom de la ville
+* Créer et affecter des code postaux (sans vérification :innocent: )
 
 ***Vous testerez vos méthodes via Advance Rest Client***
