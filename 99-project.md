@@ -38,7 +38,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 * Mettez en place une API ```CRUD-List``` pour gérer les personnes
 * Sur le même URL de base, ajouter les méthode pour créer une adresse liée à une personne.
-    * *Pensez à la lier avec un code-postal
+    * *Pensez à la lier avec un code-postal*
 
 ## Barême
 
