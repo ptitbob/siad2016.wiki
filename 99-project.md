@@ -32,6 +32,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 * Mettez en place une API permettant de liste toutes les ville d'un département, de rendre une ville seule selon son code postal.
 * D'ajouter un code postal
+    * Si le code postal existe, l'application devra renvoyer une erreur ```466```.
 
 
 ### Gestion des personnes (*et adresse*)
@@ -42,13 +43,13 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 ## Barême
 
-* Respet des recommandations (organisation du code) : 2 points
-* Respet des bonnes pratique Java et respet des consignes y afférent : 2 points
+* Respect des recommandations (organisation du code) : 2 points
+* Respect des bonnes pratique Java et respet des consignes y afférent : 2 points
 * Projet compilant (et au moins un peu modifié) : 1 points
 * Annotation des beans renvoyés pour le binding XML : 3 points
-* SOAP (5 points)
+* SOAP (4 points)
     * developpement : 3 points
-    * wsdl : 2 points
+    * wsdl : 1 points
 * REST (8 points)
     * Gestion ville : 3 points
     * Gestion personne : 5 points
