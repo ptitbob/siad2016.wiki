@@ -17,7 +17,7 @@ Afin de valider votre projet, vous devrez me rendre :
     * Une presentation du votre projet contenant pour chaque éléments : 
         * Les URLs de chaque API exposée (ou l'accès) au WSDL
     * Vos choix (facultatif) d'implementation
-    * La documntation de votre API REST.
+    * La documentation de votre API REST.
 * Le repertoire ```src``` de votre module ```50-projet```
 * le fichier ```WSDL``` généré par votre web service SOAP
 
