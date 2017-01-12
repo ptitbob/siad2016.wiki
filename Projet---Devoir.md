@@ -2,7 +2,7 @@
 
 > Ce projet vous permettra d'exposer des services web à l'ancienne et de créer une API REST.
 
-Vous prendrez comme base le module ```50-project``` afin de le compléter avec les réponses au demandes ci-dessous.
+Vous prendrez comme base le module **```50-project```** afin de le compléter avec les réponses au demandes ci-dessous.
 
 ## Le modele
 
@@ -37,7 +37,7 @@ Les web service REST devront renvoyer les données au format ```JSON``` & ```XML
 
 Le code devra être en anglais, ***mais les URL devront être en français ainsi que les identifiants XML***.
 
-Les variable et nom de méthode doivent être significatif.
+Les variables et noms de méthode doivent être significatif.
 
 ***Attention*** même si le monde de l'informatique est un formidable lieu d'échange et de coopération, essayez de faire ce travail par binôme, l'entraide est entendu, mais la recopie de code est à eviter.
 Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honneteté.
@@ -52,9 +52,12 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 ***Vous devrez fournir dans le document attaché à votre projet les URLs, ainsi que les paramètres (incluant le verbe)***.
 
+> *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée*.
+
 ### Gestion d'accès aux villes.
 
 * Mettez en place une API permettant de liste toutes les ville d'un département, de rendre une ville seule selon son code INSEE.
+* Verifier si un code postal appartient bien à une ville.
 * D'ajouter un code postal
     * Si le code postal existe, l'application devra renvoyer une erreur ```466```.
 
@@ -64,17 +67,19 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 * Mettez en place une API **```CRUD-List```** pour gérer les personnes
 * Sur le même URL de base, ajouter les méthode pour créer une adresse liée à une personne.
     * *Pensez à la lier avec un code-postal* et *une ville* (attention à la cohérence des données - vous aurez a determiner en accord avec les code HTTP existant celui qui pourrai être le plus cohérent/satisfant)
+* Modifier une adresse associé à une personne
+* Supprimer l'adresse d'une personne
 
 ## Barême
 
-* Respect des recommandations (organisation du code) : 2 points
-* Respect des bonnes pratique Java et respet des consignes y afférent : 2 points
-* Projet compilant (et au moins un peu modifié :trollface: ) : 1 points
+* Projet compilant (et au moins un peu modifié :trollface: ) : 2 points
+* Respect des recommandations (organisation du code) et des bonnes pratiques de codage Java : 2 points 
 * Annotation des beans renvoyés pour le binding XML : 3 points
 * SOAP (4 points)
     * developpement : 3 points
     * wsdl : 1 points
-* REST (8 points)
+* REST (9 points)
+    * Forme et cohérence de l'API exposé : 1 points
     * Gestion ville : 3 points
     * Gestion personne : 5 points
 
