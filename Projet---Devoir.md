@@ -56,7 +56,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 ***Vous devrez fournir dans le document attaché à votre projet les URLs, ainsi que les paramètres (incluant le verbe)***.
 
-> *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée (qui devra être indiqué dans votre documentation)*.
+> *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée (qui devra être indiquée dans votre documentation)*.
 
 ### Gestion des personnes (*et adresse*)
 
