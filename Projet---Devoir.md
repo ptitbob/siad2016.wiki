@@ -58,14 +58,6 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 > *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée (qui devra être indiqué dans votre documentation)*.
 
-### Gestion d'accès aux villes.
-
-* Mettez en place une API permettant de liste toutes les ville d'un département, de rendre une ville seule selon son code INSEE.
-* Verifier si un code postal appartient bien à une ville.
-* D'ajouter un code postal
-    * Si le code postal existe, l'application devra renvoyer une erreur ```466```.
-
-
 ### Gestion des personnes (*et adresse*)
 
 * Mettez en place une API **```CRUD-List```** pour gérer les personnes
@@ -73,6 +65,10 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
     * *Pensez à la lier avec un code-postal* et *une ville* (attention à la cohérence des données - vous aurez a determiner en accord avec les code HTTP existant celui qui pourrai être le plus cohérent/satisfant)
 * Modifier une adresse associé à une personne
 * Supprimer l'adresse d'une personne
+* Renvoyer le nombre de personne pour
+    * une ville
+    * un département
+    * une région
 
 ## Barême
 
@@ -84,8 +80,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
     * wsdl : 1 points
 * REST (9 points)
     * Forme et cohérence de l'API exposé : 1 points
-    * Gestion ville : 3 points
-    * Gestion personne : 5 points
+    * Gestion personne : 8 points
 
 Have fun :thumbsup:
 

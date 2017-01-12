@@ -53,7 +53,7 @@ Vous créez une ressource afin d'acceder aux information liées aux département
     * Renvoyer le chef-lieu d'un département
 * PUT
     * Changer le chef-lieu d'un département
-        * Si la ville n'est pas dans le département, renvoyez une erreur 404 (*petit indice, regarder comment sont gérées les exception au niveau de l'API région* :stuck_out_tongue_winking_eye:)
+        * Si la ville n'est pas dans le département, renvoyez une erreur dont vous justifirez le code (*petit indice, regarder comment sont gérées les exception au niveau de l'API région* :stuck_out_tongue_winking_eye:)
         * Attention, cette vérification est une vérification "métier", développez la en conséquence :satellite:
 
 ***Vous testerez vos méthodes via Advance Rest Client***
