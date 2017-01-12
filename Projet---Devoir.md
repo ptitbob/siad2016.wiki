@@ -43,6 +43,8 @@ Les variables et noms de méthode doivent être significatif.
 > ***Attention*** même si le monde de l'informatique est un formidable lieu d'échange et de coopération, essayez de faire ce travail par binôme, l'entraide est entendu, mais la recopie de code est à eviter.
 > Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honnêteté.
 
+> Utilisez la machine virtuelle, elle est configurée pour vos developpement. Mais vous pouvez aussi choisir votre propre envirronnement de developpement (*vous trouverez les fichier source Docker afin de configurer votre envirronnement si vous le souhaiter*)
+
 ## Web services SOAP
 
 Créer un service SOAP permettant de récupérer la liste de toutes les ville d'un département.
@@ -85,3 +87,5 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
     * Gestion personne : 5 points
 
 Have fun :thumbsup:
+
+> nota bene : ce projet neccessite entre 3h et 10h d'effort.
