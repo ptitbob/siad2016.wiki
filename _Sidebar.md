@@ -11,4 +11,4 @@
 * [JAXRS - Java API for RestService](https://github.com/ptitbob/siad2016/wiki/40-JAXRS)
 
 ##### Le projet
-* [Intitulé du projet](https://github.com/ptitbob/siad2016/wiki/99-project)
+* [Intitulé du projet](https://github.com/ptitbob/siad2016/wiki/Projet---Devoir)
