@@ -15,21 +15,20 @@ Afin de valider votre projet, vous devrez me rendre :
 * Un document PDF contenant : 
     * Vos deux identité (nom, prenom, n° universitaire)
     * Une presentation du votre projet contenant pour chaque éléments : 
-        * Les URLs de chaque API exposé (ou l'accès) au WSDL
+        * Les URLs de chaque API exposée (ou l'accès) au WSDL
     * Vos choix (facultatif) d'implementation
     * La documntation de votre API REST.
 * Le repertoire ```src``` de votre module ```50-projet```
 * le fichier ```WSDL``` généré par votre web service SOAP
 
 Le tout dans un fichier zip/rar a envoyer sur l'adresse ***siad-m2@shipstone.org***.
+Le fichier compressé devra être nommé par vos deux identifiant universitaire séparé par le signe moisn (-).
 
 > ***Dernier délai : 25 février 2017***.
->
-> Toute pieces manquante pourra être préjudiciable
 
 ## Recommandations
 
-Les web service devront être localisés dans les repertoires correct, ainsi que les bean que vous jugerez utile de créer.
+Les web service devront être localisés dans les packages correct, ainsi que les bean que vous jugerez utile de créer.
 
 Vous devrez créer les services d'acces et de manipulation des données en accord avec le framework JavaEE (EJB), *les entités JPA sont déjà créées*.
 
@@ -39,8 +38,8 @@ Le code devra être en anglais, ***mais les URL devront être en français ainsi
 
 Les variables et noms de méthode doivent être significatif.
 
-***Attention*** même si le monde de l'informatique est un formidable lieu d'échange et de coopération, essayez de faire ce travail par binôme, l'entraide est entendu, mais la recopie de code est à eviter.
-Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honneteté.
+> ***Attention*** même si le monde de l'informatique est un formidable lieu d'échange et de coopération, essayez de faire ce travail par binôme, l'entraide est entendu, mais la recopie de code est à eviter.
+> Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honnêteté.
 
 ## Web services SOAP
 
@@ -52,7 +51,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 ***Vous devrez fournir dans le document attaché à votre projet les URLs, ainsi que les paramètres (incluant le verbe)***.
 
-> *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée*.
+> *Une attention particulière sera apporté à la cohérence au nommage des URLs ainsi qu'a la norme employée (qui devra être indiqué dans votre documentation)*.
 
 ### Gestion d'accès aux villes.
 
