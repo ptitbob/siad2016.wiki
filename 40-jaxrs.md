@@ -39,7 +39,7 @@ Développez une ressource permettant d'exposer deux URL permettant de renvoyer :
 * Une chaine de caractère disant bonjour via le verbe GET
     * URL souhaitée : ```http://localhost:8080/siad/bonjour/lemonde```
 * Disant bonjour à la personne passé en paramètre d'une requête GET
-    * Exemple : ```http://localhost:8080/siad/bonjour?Tony``` qui devra renvpyer la chaine "*Bonjour Tony, comment allez vous aujourd'hui ?*".
+    * Exemple : ```http://localhost:8080/siad/bonjour?qui=Tony``` qui devra renvpyer la chaine "*Bonjour Tony, comment allez vous aujourd'hui ?*".
 
 Vous testerez ces deux URL via *Advance Rest Client*.
 
@@ -63,11 +63,15 @@ Vous créez une ressource afin d'acceder aux information liées aux département
 Créer une ressource afin de manipuler les villes.
 
 * GET
-    * endpoint renvoyant la liste des ville, globale, pour un département, pour une région
+    * endpoint renvoyant la liste des ville pour un département, pour une région (prioritaire)
         * Il est impératif que cela soit la même URL qui renvoi ces informations.
     * Détail d'une ville selon son numéro INSEE
 * POST
     * Création d'une ville qui doit être relié à une région et un département
+        * Paramètres
+            * n° INSEE de la région
+            * n° INSEE du département
+            * nom de la ville
 * DELETE
     * Suppression d'une ville
 * PUT
