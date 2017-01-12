@@ -21,7 +21,7 @@ Afin de valider votre projet, vous devrez me rendre :
 * Le repertoire ```src``` de votre module ```50-projet```
 * le fichier ```WSDL``` généré par votre web service SOAP
 
-Le tout dans un fichier zip/rar a envoyer sur l'adresse ***siad-m2@shipstone.org***.
+Le tout dans un fichier zip/rar a envoyer sur l'adresse ***siad-m2@shipstone.org*** ou me remettre en main propre le 20/01.
 Le fichier compressé devra être nommé par vos deux identifiant universitaire séparé par le signe moins (-).
 
 > ***Dernier délai : 25 février 2017*** *(via un envoi de mail)*.
