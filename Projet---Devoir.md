@@ -24,7 +24,9 @@ Afin de valider votre projet, vous devrez me rendre :
 Le tout dans un fichier zip/rar a envoyer sur l'adresse ***siad-m2@shipstone.org***.
 Le fichier compressé devra être nommé par vos deux identifiant universitaire séparé par le signe moins (-).
 
-> ***Dernier délai : 25 février 2017***.
+> ***Dernier délai : 25 février 2017*** *(via un envoi de mail)*.
+>
+> *Mais vous pouvez aussi me le rendre en main propre le vendredi 20 janvier 2017, je serai présent à l'université*.
 
 ## Recommandations
 
