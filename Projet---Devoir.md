@@ -2,9 +2,30 @@
 
 > Ce projet vous permettra d'exposer des services web à l'ancienne et de créer une API REST.
 
+Vous prendrez comme base le module ```50-project``` afin de le compléter avec les réponses au demandes ci-dessous.
+
 ## Le modele
 
 ![Le modele](images/modele.png)
+
+## Élements à rendre
+
+Afin de valider votre projet, vous devrez me rendre :
+
+* Un document PDF contenant : 
+    * Vos deux identité (nom, prenom, n° universitaire)
+    * Une presentation du votre projet contenant pour chaque éléments : 
+        * Les URLs de chaque API exposé (ou l'accès) au WSDL
+    * Vos choix (facultatif) d'implementation
+    * La documntation de votre API REST.
+* Le repertoire ```src``` de votre module ```50-projet```
+* le fichier ```WSDL``` généré par votre web service SOAP
+
+Le tout dans un fichier zip/rar a envoyer sur l'adresse ***siad-m2@shipstone.org***.
+
+> ***Dernier délai : 25 février 2017***.
+>
+> Toute pieces manquante pourra être préjudiciable
 
 ## Recommandations
 
@@ -16,7 +37,10 @@ Les web service REST devront renvoyer les données au format ```JSON``` & ```XML
 
 Le code devra être en anglais, ***mais les URL devront être en français ainsi que les identifiants XML***.
 
-Les variable et nom de méthode doivent être significatif
+Les variable et nom de méthode doivent être significatif.
+
+***Attention*** même si le monde de l'informatique est un formidable lieu d'échange et de coopération, essayez de faire ce travail par binôme, l'entraide est entendu, mais la recopie de code est à eviter.
+Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honneteté.
 
 ## Web services SOAP
 
@@ -30,22 +54,22 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 ### Gestion d'accès aux villes.
 
-* Mettez en place une API permettant de liste toutes les ville d'un département, de rendre une ville seule selon son code postal.
+* Mettez en place une API permettant de liste toutes les ville d'un département, de rendre une ville seule selon son code INSEE.
 * D'ajouter un code postal
     * Si le code postal existe, l'application devra renvoyer une erreur ```466```.
 
 
 ### Gestion des personnes (*et adresse*)
 
-* Mettez en place une API ```CRUD-List``` pour gérer les personnes
+* Mettez en place une API **```CRUD-List```** pour gérer les personnes
 * Sur le même URL de base, ajouter les méthode pour créer une adresse liée à une personne.
-    * *Pensez à la lier avec un code-postal*
+    * *Pensez à la lier avec un code-postal* et *une ville* (attention à la cohérence des données - vous aurez a determiner en accord avec les code HTTP existant celui qui pourrai être le plus cohérent/satisfant)
 
 ## Barême
 
 * Respect des recommandations (organisation du code) : 2 points
 * Respect des bonnes pratique Java et respet des consignes y afférent : 2 points
-* Projet compilant (et au moins un peu modifié) : 1 points
+* Projet compilant (et au moins un peu modifié :trollface: ) : 1 points
 * Annotation des beans renvoyés pour le binding XML : 3 points
 * SOAP (4 points)
     * developpement : 3 points
