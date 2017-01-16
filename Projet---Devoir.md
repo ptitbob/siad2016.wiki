@@ -4,6 +4,17 @@
 
 Vous prendrez comme base le module **```50-project```** afin de le compléter avec les réponses au demandes ci-dessous.
 
+## Erratum
+
+> Une de vos collègue m'a signalé une erreur concernant la configuration de la base de donnée. Il s'agit d'un loupé de mise à jour entre mon espace de travail et vos machines virtuelles.
+
+***Pour cela, executez le script suivant sur la base de donnée :***
+
+```sql
+alter table person add COLUMN ADDRESS_FK BIGINT;
+````
+
+
 ## Le modele
 
 ![Le modele](images/modele.png)
