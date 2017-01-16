@@ -15,7 +15,7 @@ alter table person add COLUMN ADDRESS_FK BIGINT;
 
 CREATE TABLE address
 (
-    address_id BIGINT PRIMARY KEY NOT NULL,
+    address_id BIGINT NOT NULL,
     floor INTEGER,
     line1 VARCHAR(100),
     line2 VARCHAR(100),
