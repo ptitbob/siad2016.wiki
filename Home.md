@@ -14,9 +14,9 @@ alter table person add COLUMN ADDRESS_FK BIGINT;
 CREATE TABLE address
 (
     address_id BIGINT PRIMARY KEY NOT NULL,
-    line2 VARCHAR(100),
     floor INTEGER,
     line1 VARCHAR(100),
+    line2 VARCHAR(100),
     city_fk BIGINT,
     zipcode_fk BIGINT,
     CONSTRAINT fk_address_city_fk FOREIGN KEY (city_fk) REFERENCES city (id),
@@ -32,7 +32,7 @@ CREATE SEQUENCE "address_sequence"
   NO MINVALUE
   NO MAXVALUE
   CACHE 1;
-  
+
 ````
 
 
