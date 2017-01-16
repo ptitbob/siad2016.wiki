@@ -12,6 +12,32 @@ Vous prendrez comme base le module **```50-project```** afin de le compléter av
 
 ```sql
 alter table person add COLUMN ADDRESS_FK BIGINT;
+
+
+
+CREATE TABLE address
+(
+    address_id BIGINT PRIMARY KEY NOT NULL,
+    line2 VARCHAR(100),
+    floor INTEGER,
+    line1 VARCHAR(100),
+    city_fk BIGINT,
+    zipcode_fk BIGINT,
+    CONSTRAINT fk_address_city_fk FOREIGN KEY (city_fk) REFERENCES city (id),
+    CONSTRAINT fk_address_zipcode_fk FOREIGN KEY (zipcode_fk) REFERENCES zipcode (id)
+);
+
+ALTER TABLE ONLY "address"
+  ADD CONSTRAINT "PK_address_id" PRIMARY KEY ("address_id");
+
+CREATE SEQUENCE "address_sequence"
+  START WITH 1
+  INCREMENT BY 1
+  NO MINVALUE
+  NO MAXVALUE
+  CACHE 1;
+
+
 ````
 
 
