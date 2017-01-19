@@ -78,7 +78,7 @@ Les variables et noms de méthode doivent être significatif.
 > Si vous recupérez du code d'un binôme de collegues, indiquez le, c'est une marque d'honnêteté.
 
 
-> Utilisez la machine virtuelle, elle est configurée pour vos developpement. Mais vous pouvez aussi choisir votre propre envirronnement de developpement (*vous trouverez les fichier source Docker afin de configurer votre envirronnement si vous le souhaité*)
+> Utilisez la machine virtuelle, elle est configurée pour vos developpements. Mais vous pouvez aussi choisir votre propre envirronnement de developpement (*vous trouverez les fichier source Docker afin de configurer votre environnement si vous le souhaitez*)
 
 ## Web services SOAP
 
