@@ -113,7 +113,7 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
     * developpement : 3 points
     * wsdl : 1 points
 * REST (9 points)
-    * Forme et cohérence de l'API exposé : 1 points
+    * Forme et cohérence de l'API exposée : 1 points
     * Gestion personne : 8 points
 
 Have fun :thumbsup:
