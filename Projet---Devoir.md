@@ -118,4 +118,4 @@ Créer un service SOAP permettant de récupérer la liste de toutes les ville d'
 
 Have fun :thumbsup:
 
-> nota bene : ce projet neccessite entre 3h et 10h d'effort.
+> La solution de ce projet se situe dans le module `50-project-soluce`.
